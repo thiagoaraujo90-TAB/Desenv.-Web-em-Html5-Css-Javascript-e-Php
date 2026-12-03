@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre | Apollo Pet Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a href="index.html" class="logo">🐾 Apollo <span>Pet Shop</span></a>
+      <button class="btn-menu" aria-label="Abrir menu">☰</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="agendamento.html">Agendamento</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="admin.html">Gerenciar</a></li>
+        <li><a href="carrinho.html" class="carrinho-link">🛒 Carrinho<span class="contador">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <h1>Sobre a Apollo</h1>
+        <p>Conheça nossa história.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container sobre-texto">
+        <p>A <strong>Apollo Pet Shop</strong> nasceu em 2015 do amor por um cachorro chamado Apollo, um vira-lata caramelo que mudou a vida da nossa fundadora.</p>
+        <p>Hoje somos referência em banho, tosa e atendimento veterinário, sempre com respeito ao bem-estar animal. Nossa missão é oferecer cuidado de qualidade, com carinho e preço justo.</p>
+        <div class="grid" style="margin-top:30px">
+          <div class="card"><div class="icone">🎯</div><h3>Missão</h3><p>Cuidar de cada pet como se fosse nosso.</p></div>
+          <div class="card"><div class="icone">👁️</div><h3>Visão</h3><p>Ser o pet shop mais querido da cidade.</p></div>
+          <div class="card"><div class="icone">💎</div><h3>Valores</h3><p>Amor, ética, transparência e bem-estar.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Perguntas frequentes</h2>
+        <div class="faq-item">
+          <button class="faq-pergunta">Preciso agendar o banho? <span>+</span></button>
+          <div class="faq-resposta"><p>Recomendamos agendar pela página de Agendamento para garantir seu horário.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Vocês atendem gatos? <span>+</span></button>
+          <div class="faq-resposta"><p>Sim! Temos um espaço separado e tranquilo exclusivo para felinos.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Quais formas de pagamento aceitam? <span>+</span></button>
+          <div class="faq-resposta"><p>Aceitamos Pix, cartões de crédito e débito e dinheiro.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Têm serviço de leva e traz? <span>+</span></button>
+          <div class="faq-resposta"><p>Sim, buscamos e entregamos seu pet em um raio de 5 km.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>🐾 Apollo Pet Shop — Rua dos Animais, 123 · (11) 4002-8922</p>
+      <p>Seg a Sáb, 8h às 19h · <a href="contato.html">Fale conosco</a></p>
+      <p>&copy; <span id="ano"></span> Apollo Pet Shop. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <button id="btnTopo" class="btn" aria-label="Voltar ao topo">↑</button>
+  <div id="toast" class="toast"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

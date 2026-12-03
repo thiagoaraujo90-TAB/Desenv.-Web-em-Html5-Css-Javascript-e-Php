@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento | Apollo Pet Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a href="index.html" class="logo">🐾 Apollo <span>Pet Shop</span></a>
+      <button class="btn-menu" aria-label="Abrir menu">☰</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="agendamento.html">Agendamento</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="admin.html">Gerenciar</a></li>
+        <li><a href="carrinho.html" class="carrinho-link">🛒 Carrinho<span class="contador">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <h1>Agende um horário</h1>
+        <p>Preencha os dados abaixo para reservar o atendimento do seu pet.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <form id="formAgendamento" class="form-box" novalidate>
+          <div id="alertaAgendamento" class="alerta"></div>
+
+          <h3 style="margin-bottom:14px">Dados do tutor</h3>
+          <div class="campo">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" name="nome" data-regra="nome" placeholder="Ex.: Ana Souza">
+            <div class="msg-erro"></div>
+          </div>
+          <div class="linha">
+            <div class="campo">
+              <label for="telefone">Telefone *</label>
+              <input type="tel" id="telefone" name="telefone" data-regra="telefone" placeholder="(11) 99999-9999">
+              <div class="msg-erro"></div>
+            </div>
+            <div class="campo">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" data-regra="email" placeholder="voce@email.com">
+              <div class="msg-erro"></div>
+            </div>
+          </div>
+
+          <h3 style="margin:10px 0 14px">Dados do pet</h3>
+          <div class="linha">
+            <div class="campo">
+              <label for="pet">Nome do pet *</label>
+              <input type="text" id="pet" name="pet" data-regra="obrigatorio" placeholder="Ex.: Apollo">
+              <div class="msg-erro"></div>
+            </div>
+            <div class="campo">
+              <label for="especie">Espécie *</label>
+              <select id="especie" name="especie" data-regra="obrigatorio">
+                <option value="">Selecione</option>
+                <option>Cachorro</option>
+                <option>Gato</option>
+                <option>Outro</option>
+              </select>
+              <div class="msg-erro"></div>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="servico">Serviço *</label>
+            <select id="servico" name="servico" data-regra="obrigatorio">
+              <option value="">Selecione o serviço</option>
+            </select>
+            <div class="msg-erro"></div>
+          </div>
+          <div class="linha">
+            <div class="campo">
+              <label for="data">Data *</label>
+              <input type="date" id="data" name="data" data-regra="data">
+              <div class="msg-erro"></div>
+            </div>
+            <div class="campo">
+              <label for="horario">Horário *</label>
+              <select id="horario" name="horario" data-regra="obrigatorio">
+                <option value="">Selecione</option>
+                <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option>
+                <option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option>
+                <option>17:00</option><option>18:00</option>
+              </select>
+              <div class="msg-erro"></div>
+            </div>
+          </div>
+          <button type="submit" class="btn">Confirmar agendamento</button>
+        </form>
+
+        <h2 style="margin-top:50px">Meus agendamentos</h2>
+        <ul class="lista-agend" id="listaAgendamentos"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>🐾 Apollo Pet Shop — Rua dos Animais, 123 · (11) 4002-8922</p>
+      <p>Seg a Sáb, 8h às 19h · <a href="contato.html">Fale conosco</a></p>
+      <p>&copy; <span id="ano"></span> Apollo Pet Shop. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <button id="btnTopo" class="btn" aria-label="Voltar ao topo">↑</button>
+  <div id="toast" class="toast"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

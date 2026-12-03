@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos | Apollo Pet Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a href="index.html" class="logo">🐾 Apollo <span>Pet Shop</span></a>
+      <button class="btn-menu" aria-label="Abrir menu">☰</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="agendamento.html">Agendamento</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="admin.html">Gerenciar</a></li>
+        <li><a href="carrinho.html" class="carrinho-link">🛒 Carrinho<span class="contador">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <h1>Produtos</h1>
+        <p>Rações, brinquedos, acessórios e higiene.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filtros">
+          <input type="search" id="busca" placeholder="🔍 Buscar produto...">
+          <select id="ordem">
+            <option value="padrao">Ordenar por</option>
+            <option value="menor">Menor preço</option>
+            <option value="maior">Maior preço</option>
+            <option value="nome">Nome (A-Z)</option>
+          </select>
+        </div>
+        <div class="filtros">
+          <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+          <button class="filtro-btn" data-categoria="racao">Rações</button>
+          <button class="filtro-btn" data-categoria="brinquedo">Brinquedos</button>
+          <button class="filtro-btn" data-categoria="acessorio">Acessórios</button>
+          <button class="filtro-btn" data-categoria="higiene">Higiene</button>
+        </div>
+        <div class="grid" id="listaProdutos"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>🐾 Apollo Pet Shop — Rua dos Animais, 123 · (11) 4002-8922</p>
+      <p>Seg a Sáb, 8h às 19h · <a href="contato.html">Fale conosco</a></p>
+      <p>&copy; <span id="ano"></span> Apollo Pet Shop. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <button id="btnTopo" class="btn" aria-label="Voltar ao topo">↑</button>
+  <div id="toast" class="toast"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
