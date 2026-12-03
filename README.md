@@ -45,7 +45,8 @@ petshop/
 ├── js/admin.js             ← CRUD via AJAX (fetch)
 ├── api/produtos.php        ← API PHP (GET, POST, PUT, DELETE)
 ├── config/conexao.php      ← conexão PDO com o MySQL
-└── database/apollo_petshop.sql ← criação do banco + produtos iniciais
+├── database/apollo_petshop.sql ← criação do banco + produtos iniciais
+└── entregas/               ← .zip de cada entrega (1, 2 e 3)
 ```
 
 ## Como rodar (XAMPP)
